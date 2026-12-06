@@ -1,0 +1,26 @@
+[
+    {
+        "id": "H001",
+        "name": "Atlas Medical Center",
+        "latitude": 33.7820,
+        "longitude": -118.1880,
+        "specialties": ["General", "Trauma", "Cardiology"],
+        "capacity": 10
+    },
+    {
+        "id": "H002",
+        "name": "Harbor Regional Hospital",
+        "latitude": 33.7910,
+        "longitude": -118.1770,
+        "specialties": ["General", "Neurology"],
+        "capacity": 8
+    },
+    {
+        "id": "H003",
+        "name": "Pacific Community Hospital",
+        "latitude": 33.7750,
+        "longitude": -118.1650,
+        "specialties": ["General", "Pediatrics"],
+        "capacity": 5
+    }
+]

@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+streamlit-folium>=0.23,<1
+osmnx>=2.0,<3
+networkx>=3.4,<4
+folium>=0.18,<1
+pytest>=8,<10
+scikit-learn>=1.5,<2
+python-dotenv>=1.0,<2
